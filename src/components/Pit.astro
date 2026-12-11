@@ -4,8 +4,6 @@ import { chapters, supplement, projectHref, period, duration } from '../data/pro
 import { team, since, qualifying, sectors } from '../data/experience';
 
 const q = qualifying.internship;
-// the clients Kevin was placed with, in order, without Zinderlabs' own work or the NDA client
-const clients = [...new Set(sectors.filter(s => s.client !== team && !s.nda).map(s => s.client))];
 ---
 <main id="pit" class="pit" aria-labelledby="pit-title">
   <p class="pit-flag">Pit limiter on</p>
@@ -18,7 +16,7 @@ const clients = [...new Set(sectors.filter(s => s.client !== team && !s.nda).map
 
   <h2 id="pit-experience">Experience</h2>
   <ol class="pit-rows">
-    <li><span class="when">{since.slice(0, 4)} – now</span><b>{team}</b><span class="d">Consultant, frontend and full-stack · clients include {clients.join(', ')}</span></li>
+    <li><span class="when">{since.slice(0, 4)} – now</span><b>{team}</b><span class="d">Consultant, frontend and full-stack</span></li>
     <li><span class="when">{qualifying.years}</span><b>{qualifying.title}</b><span class="d">{qualifying.school} · internship at {q.client} on {q.project}, {q.start.slice(0, 4)}</span></li>
   </ol>
 

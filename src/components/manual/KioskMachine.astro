@@ -1,5 +1,5 @@
 ---
-/* Fig. 3.1 for the Aurubis kiosk: the guided check-in as the state machine it was built as. The spine runs
+/* Fig. 3.1 for the check-in kiosk: the guided check-in as the state machine it was built as. The spine runs
    every check-in from idle to the printout; three choices read what the kiosk already knows and either skip
    ahead or take a detour (the driver form, the delivery form, the safety video). The devices the machine
    drives hang off the states that drive them: the touchscreen, the ID scanner, the yard program from
@@ -75,7 +75,7 @@ const bays = { A: [9, 63], B: [26, 55], C: [43, 63] } as const;
       <span class="km-n">Find the booking</span>
       <span class="km-x">Looks for this delivery in the yard program</span>
     </div>
-    <a class="km-dev km-yard fig-part" data-dev="book" data-feeds="net" href="/projects/aurubis-scrap-yard/">
+    <a class="km-dev km-yard fig-part" data-dev="book" data-feeds="net" href="/projects/scrap-yard/">
       <span class="km-port" aria-hidden="true"></span>
       <span class="km-yt"><b>2</b>Yard program</span>
       <span class="km-yx">Chapter 2: the check-in step of Fig. 2.1</span>

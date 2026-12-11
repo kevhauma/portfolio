@@ -95,8 +95,8 @@ export const projects: Project[] = [
     source: { label: 'github.com/kevhauma/money-mosaic-v2', href: gh('money-mosaic-v2') }
   },
   {
-    slug: 'aurubis-scrap-yard', n: '2', kind: 'chapter', wire: 'G',
-    title: 'Scrap yard management', client: 'Aurubis', start: '2021-09', end: '2023-03', role: 'Full-stack developer', team: '3–5',
+    slug: 'scrap-yard', n: '2', kind: 'chapter', wire: 'G',
+    title: 'Scrap yard management', client: 'Copper recycler', start: '2021-09', end: '2023-03', role: 'Full-stack developer', team: '3–5',
     line: 'Planning to invoicing for a multi-plant copper scrapyard',
     summary: [
       'Yard management for a multi-plant copper scrapyard, in the client\'s languages: one program that carries a delivery from planning, through check-in, weighing, drop-off and sampling, to the invoice.',
@@ -120,12 +120,12 @@ export const projects: Project[] = [
     ],
     notes: [
       'The back end moved from .NET Framework to .NET 6 as a team effort: the new back end was built side by side with the old one, then the yard cut over to it.',
-      'As a Zinderlabs consultant at Rekencentra, on a project for Aurubis.'
+      'As a Zinderlabs consultant.'
     ]
   },
   {
-    slug: 'aurubis-kiosk', n: '3', kind: 'chapter', wire: 'U',
-    title: 'Driver check-in kiosk', client: 'Aurubis', start: '2023-03', end: '2023-07', role: 'Full-stack developer', team: '2–3',
+    slug: 'check-in-kiosk', n: '3', kind: 'chapter', wire: 'U',
+    title: 'Driver check-in kiosk', client: 'Copper recycler', start: '2023-03', end: '2023-07', role: 'Full-stack developer', team: '2–3',
     line: 'Self-service check-in for delivery drivers, run by a state machine',
     summary: [
       'A multilingual self-service check-in for delivery drivers, with an ID scanner, a printer, safety videos and a site map guide.',
@@ -148,12 +148,12 @@ export const projects: Project[] = [
     ],
     notes: [
       'Fig. 3.1 is simplified: the drop-off spots A to C stand in for the real yard, where each material and plant has its own.',
-      'As a Zinderlabs consultant at Rekencentra, on a project for Aurubis.'
+      'As a Zinderlabs consultant.'
     ]
   },
   {
-    slug: 'arcom-dba-tool', n: '4', kind: 'chapter', wire: 'B',
-    title: 'DBA tool', client: 'ArCom', start: '2023-07', end: '2024-07', role: 'Full-stack developer', team: '1–3',
+    slug: 'dba-tool', n: '4', kind: 'chapter', wire: 'B',
+    title: 'DBA tool', client: 'Enterprise client', start: '2023-07', end: '2024-07', role: 'Full-stack developer', team: '1–3',
     line: 'A legacy C++ application rebuilt for the web, without its source code',
     summary: [
       'A web-based DBA tool replacing a legacy C++ application, on the same database. There was no source code: the old application was reverse-engineered from the outside.',
@@ -177,7 +177,7 @@ export const projects: Project[] = [
       { id: 'db', title: 'Database', text: 'The same MSSQL database, kept', feeds: ['sql'] },
       { id: 'docs', title: 'Documentation', text: 'A Docusaurus site, where the old application had none', feeds: ['docs'] }
     ],
-    notes: ['As a Zinderlabs consultant at Rekencentra, on a project for ArCom.']
+    notes: ['As a Zinderlabs consultant.']
   },
   {
     slug: 'quackbot', n: '5', kind: 'chapter', wire: 'S',
@@ -236,8 +236,8 @@ export const projects: Project[] = [
 
   // supplement: the other work-experience projects
   {
-    slug: 'clearmedia', n: 'F1', kind: 'supplement',
-    title: 'Microsoft services reselling platform', client: 'Clearmedia', start: '2025-05', end: '2026-06', role: 'Full-stack developer',
+    slug: 'reselling-platform', n: 'F1', kind: 'supplement',
+    title: 'Microsoft services reselling platform', client: 'Microsoft reseller', start: '2025-05', end: '2026-06', role: 'Full-stack developer',
     line: 'Microsoft reselling platform',
     summary: ['A B2B client portal and back office for reselling Microsoft services, including reseller packages and invoicing.'],
     figure: 'Portal and back office',
@@ -255,10 +255,10 @@ export const projects: Project[] = [
     ]
   },
   {
-    slug: 'publiq', n: 'F2', kind: 'supplement',
-    title: 'UiTPAS counter app', client: 'publiq', start: '2024-08', end: '2024-11', role: 'Frontend developer',
-    line: 'UiTPAS counter app',
-    summary: ['A counter app for UiTPAS cards and profiles, migrated page by page from AngularJS to React, with a seamless fallback to the old pages.'],
+    slug: 'counter-app', n: 'F2', kind: 'supplement',
+    title: 'Leisure pass counter app', client: 'Cultural nonprofit', start: '2024-08', end: '2024-11', role: 'Frontend developer',
+    line: 'Leisure pass counter app',
+    summary: ['A counter app for leisure pass cards and profiles, migrated page by page from AngularJS to React, with a seamless fallback to the old pages.'],
     figure: 'Page-by-page migration',
     keys: [
       { id: 'ngjs', code: 'S', label: 'AngularJS', legacy: true },
@@ -273,8 +273,8 @@ export const projects: Project[] = [
     ]
   },
   {
-    slug: 'jumperke', n: 'F3', kind: 'supplement',
-    title: 'Route planning and order tool', client: 'Jumperke', start: '2021-07', end: '2021-09', role: 'Frontend developer',
+    slug: 'route-planner', n: 'F3', kind: 'supplement',
+    title: 'Route planning and order tool', client: 'Rental company', start: '2021-07', end: '2021-09', role: 'Frontend developer',
     line: 'Route planning and orders',
     summary: ['Admin tools to plan delivery and pickup routes, plus bug fixes in the client-facing order tool.'],
     figure: 'Admin and order tool',
@@ -286,11 +286,11 @@ export const projects: Project[] = [
       { id: 'routes', title: 'Route planning', text: 'Admin tools for delivery and pickup routes', feeds: ['react', 'gql'] },
       { id: 'orders', title: 'Order tool', text: 'Bug fixes in the client-facing tool', feeds: ['react', 'gql'] }
     ],
-    notes: ['Part-time, alongside VG Computers and the Platform Blog.']
+    notes: ['Part-time, alongside the webstore and the Platform Blog.']
   },
   {
-    slug: 'vg-computers', n: 'F4', kind: 'supplement',
-    title: 'Webstore', client: 'VG Computers', start: '2021-07', end: '2021-08', role: 'Full-stack developer',
+    slug: 'webstore', n: 'F4', kind: 'supplement',
+    title: 'Webstore', client: 'Computer retailer', start: '2021-07', end: '2021-08', role: 'Full-stack developer',
     line: 'Webstore and back office',
     summary: ['A webstore and its admin back office: Meteor components moved to React, plus user reviews and breadcrumbs.'],
     figure: 'Meteor to React',
@@ -305,7 +305,7 @@ export const projects: Project[] = [
       { id: 'features', title: 'Reviews · breadcrumbs', text: 'New on the store', feeds: ['react'] },
       { id: 'app', title: 'App', text: 'Still Meteor underneath', feeds: ['platform'] }
     ],
-    notes: ['Part-time, alongside Jumperke and the Platform Blog.']
+    notes: ['Part-time, alongside the route planner and the Platform Blog.']
   },
   {
     slug: 'platform-blog', n: 'F5', kind: 'supplement',
@@ -323,7 +323,7 @@ export const projects: Project[] = [
       { id: 'editor', title: 'Markdown editor', text: 'For writing them', feeds: ['ui'] },
       { id: 'data', title: 'Data', text: 'Prisma', feeds: ['prisma'] }
     ],
-    notes: ['Internal project, part-time alongside VG Computers and Jumperke.']
+    notes: ['Internal project, part-time alongside the webstore and the route planner.']
   },
   {
     slug: 'platform-planner', n: 'F6', kind: 'supplement',
